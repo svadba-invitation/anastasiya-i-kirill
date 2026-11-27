@@ -782,6 +782,23 @@ html #rec3630621301 .t396__filter {
   list-style: none;
   pointer-events: none;
 }
+#rec3630621701 .dress-palette-note {
+  position: absolute;
+  top: 689px;
+  left: 0;
+  width: 400px;
+  zoom: var(--zoom, 1);
+  margin: 0;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 15.2px;
+  letter-spacing: -0.3px;
+  line-height: 18px;
+  color: #6e5d55;
+  white-space: pre;
+  pointer-events: none;
+}
 #rec3630621701 .dress-palette__swatch {
   width: 40px;
   height: 40px;
@@ -791,7 +808,7 @@ html #rec3630621301 .t396__filter {
 html #rec3630621701 .t396__artboard,
 html #rec3630621701 .t396__carrier,
 html #rec3630621701 .t396__filter {
-  height: calc(747px * var(--zoom, 1)) !important;
+  height: calc(805px * var(--zoom, 1)) !important;
 }
 
 /* «Детали»: высота блока 863 -> 768px */
