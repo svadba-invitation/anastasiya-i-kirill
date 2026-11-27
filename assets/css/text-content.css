@@ -1,0 +1,995 @@
+/* СГЕНЕРИРОВАННЫЙ ФАЙЛ — правьте content/site-texts.mjs, не этот.
+   Собран: node scripts/build-texts.mjs
+   Здесь живёт весь текст, который на оригинале был картинками. */
+
+/* Картинки с надписями. visibility, а не display: скрытая картинка
+   сохраняет высоту элемента, и ничего не съезжает. */
+#rec3630620401 .tn-elem[data-elem-id="1788686039153000004"] .tn-atom__img,
+#rec3630621201 .tn-elem[data-elem-id="1764351555090000011"] .tn-atom__img,
+#rec3630621701 .tn-elem[data-elem-id="1764351766310000001"] .tn-atom__img,
+#rec3630622001 .tn-elem[data-elem-id="1764353971034000001"] .tn-atom__img,
+#rec3630622201 .tn-elem[data-elem-id="1764347463558000001"] .tn-atom__img,
+#rec3630622401 .tn-elem[data-elem-id="1784573695678000014"] .tn-atom__img,
+#rec3630622701 .tn-elem[data-elem-id="1764500795171000002"] .tn-atom__img,
+#rec3630623001 .tn-elem[data-elem-id="1734649031186"] .tn-atom__img,
+#rec3630620301 .tn-elem[data-elem-id="1788107392718000011"] .tn-atom__img,
+#rec3630621201 .tn-elem[data-elem-id="1784567802464000001"] .tn-atom__img,
+#rec3630621301 .tn-elem[data-elem-id="1784567802464000001"] .tn-atom__img,
+#rec3630621301 .tn-elem[data-elem-id="1764351555090000011"] .tn-atom__img,
+#rec3630621301 .tn-elem[data-elem-id="1784567840481000002"] .tn-atom__img,
+#rec3630621301 .tn-elem[data-elem-id="1784567853508000003"] .tn-atom__img,
+#rec3630621701 .tn-elem[data-elem-id="1784569536739000045"] .tn-atom__img,
+#rec3630622001 .tn-elem[data-elem-id="1764353971097000009"] .tn-atom__img,
+#rec3630622001 .tn-elem[data-elem-id="1784572903241000002"] .tn-atom__img,
+#rec3630622001 .tn-elem[data-elem-id="1784572904142000006"] .tn-atom__img,
+#rec3630622201 .tn-elem[data-elem-id="1784564724901000005"] .tn-atom__img,
+#rec3630622701 .tn-elem[data-elem-id="1784575591990000001"] .tn-atom__img,
+#rec3630623001 .tn-elem[data-elem-id="1734649042139"] .tn-atom__img,
+#rec3630623001 .tn-elem[data-elem-id="1734649049451"] .tn-atom__img {
+  visibility: hidden !important;
+}
+
+/* story-heading */
+#rec3630620401 .tn-elem[data-elem-id="1788686039153000004"]::before {
+  content: "Наша\A история любви";
+  position: absolute;
+  top: -1.76px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "Marck Script", cursive;
+  font-weight: 400;
+  font-size: 46px;
+  letter-spacing: 0px;
+  line-height: 42px;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+/* guests-heading */
+#rec3630621201 .tn-elem[data-elem-id="1764351555090000011"]::before {
+  content: "Начало\A нашей семьи";
+  position: absolute;
+  top: -2.22px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "Marck Script", cursive;
+  font-weight: 400;
+  font-size: 46px;
+  letter-spacing: 0px;
+  line-height: 42px;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+/* dress-heading */
+#rec3630621701 .tn-elem[data-elem-id="1764351766310000001"]::before {
+  content: "Дресс - код";
+  position: absolute;
+  top: 0.19px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "Marck Script", cursive;
+  font-weight: 400;
+  font-size: 46px;
+  letter-spacing: 0px;
+  line-height: 46px;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+/* details-heading */
+#rec3630622001 .tn-elem[data-elem-id="1764353971034000001"]::before {
+  content: "Детали";
+  position: absolute;
+  top: 1.05px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "Marck Script", cursive;
+  font-weight: 400;
+  font-size: 46px;
+  letter-spacing: 0px;
+  line-height: 46px;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+/* contacts-heading */
+#rec3630622201 .tn-elem[data-elem-id="1764347463558000001"]::before {
+  content: "Координатор";
+  position: absolute;
+  top: 6.7px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "Marck Script", cursive;
+  font-weight: 400;
+  font-size: 46px;
+  letter-spacing: 0px;
+  line-height: 46px;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+/* rsvp-heading */
+#rec3630622401 .tn-elem[data-elem-id="1784573695678000014"]::before {
+  content: "Анкета гостя";
+  position: absolute;
+  top: 10.78px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "Marck Script", cursive;
+  font-weight: 400;
+  font-size: 46px;
+  letter-spacing: 0px;
+  line-height: 46px;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+/* seating-heading */
+#rec3630622701 .tn-elem[data-elem-id="1764500795171000002"]::before {
+  content: "Рассадка гостей";
+  position: absolute;
+  top: 10.17px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "Marck Script", cursive;
+  font-weight: 400;
+  font-size: 46px;
+  letter-spacing: 0px;
+  line-height: 46px;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+/* seating-popup-heading */
+#rec3630623001 .tn-elem[data-elem-id="1734649031186"]::before {
+  content: "План\A рассадки";
+  position: absolute;
+  top: -1.2px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "Marck Script", cursive;
+  font-weight: 400;
+  font-size: 46px;
+  letter-spacing: 0px;
+  line-height: 42px;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+/* scroll-hint — подсказка «листайте вниз» под датой */
+#rec3630620301 .tn-elem[data-elem-id="1788107392718000011"]::before {
+  content: "ЛИСТАЙТЕ ВНИЗ";
+  position: absolute;
+  top: 0.04px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 10.511px;
+  letter-spacing: 1.659px;
+  line-height: 10.511px;
+  color: #ffffff;
+  pointer-events: none;
+  text-indent: 1.659px;
+  text-shadow: 0 1px 2px rgba(58,38,20,.55), 0 0 9px rgba(58,38,20,.45);
+}
+
+/* guests-eyebrow */
+#rec3630621201 .tn-elem[data-elem-id="1784567802464000001"]::before {
+  content: "ДОРОГИЕ ГОСТИ!";
+  position: absolute;
+  top: -1.81px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 1.08px;
+  line-height: 14px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: 1.08px;
+}
+
+/* where-eyebrow */
+#rec3630621301 .tn-elem[data-elem-id="1784567802464000001"]::before {
+  content: "ДАТА И МЕСТО";
+  position: absolute;
+  top: -0.06px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 1.08px;
+  line-height: 14px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: 1.08px;
+}
+
+/* where-date */
+#rec3630621301 .tn-elem[data-elem-id="1764351555090000011"]::before {
+  content: "06/08/2027";
+  position: absolute;
+  top: -5.27px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "3", serif;
+  font-weight: 100;
+  font-size: 68px;
+  letter-spacing: 0.68px;
+  line-height: 68px;
+  color: #93703d;
+  pointer-events: none;
+  text-indent: 0.68px;
+}
+
+#rec3630621301 .tn-elem[data-elem-id="1764351555090000011"]::after {
+  content: "пятница";
+  position: absolute;
+  top: 72px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "Marck Script", cursive;
+  font-weight: 400;
+  font-size: 24px;
+  letter-spacing: 0px;
+  line-height: 24px;
+  color: #93703d;
+  pointer-events: none;
+}
+
+/* where-venue */
+/* where-address */
+/* dress-body */
+#rec3630621701 .tn-elem[data-elem-id="1784569536739000045"]::before {
+  content: "Будем рады, если при выборе образа\A вы поддержите стиль и пастельную\A цветовую палитру нашего торжества.\A Для вдохновения мы собрали\A несколько примеров:";
+  position: absolute;
+  top: -3.13px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 15.2px;
+  letter-spacing: -0.3px;
+  line-height: 18px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: -0.3px;
+}
+
+/* details-gifts */
+#rec3630622001 .tn-elem[data-elem-id="1764353971097000009"]::before {
+  content: "ПОДАРКИ";
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 2.2px;
+  line-height: 14px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: 2.2px;
+}
+
+#rec3630622001 .tn-elem[data-elem-id="1764353971097000009"]::after {
+  content: "Если вы захотите сделать нам подарок,\A будем благодарны за вклад в бюджет нашей\A молодой семьи.";
+  position: absolute;
+  top: 24px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 15.2px;
+  letter-spacing: -0.3px;
+  line-height: 18px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: -0.3px;
+}
+
+/* details-second-day */
+#rec3630622001 .tn-elem[data-elem-id="1784572903241000002"]::before {
+  content: "ОДНОГО ДНЯ НАМ МАЛО!";
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 2.2px;
+  line-height: 14px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: 2.2px;
+}
+
+#rec3630622001 .tn-elem[data-elem-id="1784572903241000002"] .tn-atom::before {
+  content: "7 августа продолжаем веселье!";
+  position: absolute;
+  top: 21px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "Marck Script", cursive;
+  font-weight: 400;
+  font-size: 22px;
+  letter-spacing: 0px;
+  line-height: 26px;
+  color: #93703d;
+  pointer-events: none;
+}
+
+#rec3630622001 .tn-elem[data-elem-id="1784572903241000002"]::after {
+  content: "Второй день свадьбы — это свежий воздух,\A расслабленная атмосфера, любимые люди\A и никаких планов, кроме как хорошо\A провести время вместе.";
+  position: absolute;
+  top: 56px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 15.2px;
+  letter-spacing: -0.3px;
+  line-height: 18px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: -0.3px;
+}
+
+/* details-photo */
+#rec3630622001 .tn-elem[data-elem-id="1784572904142000006"]::before {
+  content: "ФОТО И ВИДЕО";
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 2.2px;
+  line-height: 14px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: 2.2px;
+}
+
+#rec3630622001 .tn-elem[data-elem-id="1784572904142000006"]::after {
+  content: "Мы будем рады увидеть праздник вашими\A глазами. Делитесь фотографиями и видео\A в наших группах:";
+  position: absolute;
+  top: 24px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 15.2px;
+  letter-spacing: -0.3px;
+  line-height: 18px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: -0.3px;
+}
+
+/* contacts-body */
+#rec3630622201 .tn-elem[data-elem-id="1784564724901000005"]::before {
+  content: "Заботу обо всех организационных деталях\A мы доверили нашему свадебному координатору.\A Если у вас появятся вопросы до или в день\A торжества, она с радостью поможет\A и подскажет всё необходимое.";
+  position: absolute;
+  top: -3.13px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 15.2px;
+  letter-spacing: -0.3px;
+  line-height: 18px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: -0.3px;
+}
+
+/* seating-body */
+#rec3630622701 .tn-elem[data-elem-id="1784575591990000001"]::before {
+  content: "В день свадьбы здесь появится план рассадки.\A Загляните в этот раздел, чтобы найти своё имя\A и узнать номер стола.";
+  position: absolute;
+  top: -3.13px;
+  left: 0px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 15.2px;
+  letter-spacing: -0.3px;
+  line-height: 18px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: -0.3px;
+}
+
+/* seating-tables-1 — демо-данные: Tilda кладёт их в шаблон до того, как вы заполните рассадку */
+#rec3630623001 .tn-elem[data-elem-id="1734649042139"]::before {
+  content: "1";
+  position: absolute;
+  top: -5.92px;
+  left: 0px;
+  right: 168.8px;
+  white-space: pre;
+  text-align: center;
+  font-family: "3", serif;
+  font-weight: 100;
+  font-size: 50.35px;
+  letter-spacing: 0px;
+  line-height: 50.35px;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+#rec3630623001 .tn-elem[data-elem-id="1734649042139"]::after {
+  content: "2";
+  position: absolute;
+  top: -5.92px;
+  left: 169.2px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "3", serif;
+  font-weight: 100;
+  font-size: 50.35px;
+  letter-spacing: 0px;
+  line-height: 50.35px;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+#rec3630623001 .tn-elem[data-elem-id="1734649042139"] .tn-atom::before {
+  content: "Арина Кириллова\A Полина Королева\A Никита Смирнов\A Максим Данилов\A Матвей Рыжов\A Александр Голубев\A Арина Ефимова\A Михаил Круглов\A Илья Баранов\A Мария Прокофьева";
+  position: absolute;
+  top: 72.63px;
+  left: 0px;
+  right: 168.8px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 15.2px;
+  letter-spacing: -0.3px;
+  line-height: 18px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: -0.3px;
+}
+
+#rec3630623001 .tn-elem[data-elem-id="1734649042139"] .tn-atom::after {
+  content: "Иван Зайцев\A Варвара Антонова\A Степан Дроздов\A Тимофей Григорьев\A Матвей Николаев\A Алексей Волков\A Софья Егорова\A Кира Сидорова\A Алиса Зайцева\A Виктория Воробьева";
+  position: absolute;
+  top: 72.63px;
+  left: 169.2px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 15.2px;
+  letter-spacing: -0.3px;
+  line-height: 18px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: -0.3px;
+}
+
+#rec3630623001 .tn-elem[data-elem-id="1734649042139"] .tn-atom {
+  background-image: linear-gradient(#6e5d55, #6e5d55), linear-gradient(#6e5d55, #6e5d55) !important;
+  background-repeat: no-repeat !important;
+  background-position: 4.5px 55.5px, 173.5px 55.5px !important;
+  background-size: 150px 1.25px, 154.5px 1.25px !important;
+}
+
+/* seating-tables-2 — демо-данные: Tilda кладёт их в шаблон до того, как вы заполните рассадку */
+#rec3630623001 .tn-elem[data-elem-id="1734649049451"]::before {
+  content: "3";
+  position: absolute;
+  top: -5.92px;
+  left: 0px;
+  right: 168.8px;
+  white-space: pre;
+  text-align: center;
+  font-family: "3", serif;
+  font-weight: 100;
+  font-size: 50.35px;
+  letter-spacing: 0px;
+  line-height: 50.35px;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+#rec3630623001 .tn-elem[data-elem-id="1734649049451"]::after {
+  content: "4";
+  position: absolute;
+  top: -5.92px;
+  left: 169.2px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "3", serif;
+  font-weight: 100;
+  font-size: 50.35px;
+  letter-spacing: 0px;
+  line-height: 50.35px;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+#rec3630623001 .tn-elem[data-elem-id="1734649049451"] .tn-atom::before {
+  content: "Мария Лыкова\A Амелия Лопатина\A Александр Журавлев\A Александра Архипова\A Иван Кузнецов\A Михаил Кузьмин\A Даниил Афанасьев\A Алексей Сазонов\A Владимир Лавров\A Виктория Киселева";
+  position: absolute;
+  top: 72.63px;
+  left: 0px;
+  right: 168.8px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 15.2px;
+  letter-spacing: -0.3px;
+  line-height: 18px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: -0.3px;
+}
+
+#rec3630623001 .tn-elem[data-elem-id="1734649049451"] .tn-atom::after {
+  content: "Арина Кириллова\A Полина Королева\A Никита Смирнов\A Максим Данилов\A Матвей Рыжов\A Александр Голубев\A Арина Ефимова\A Михаил Круглов\A Илья Баранов\A Мария Прокофьева";
+  position: absolute;
+  top: 72.63px;
+  left: 169.2px;
+  right: 0px;
+  white-space: pre;
+  text-align: center;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 15.2px;
+  letter-spacing: -0.3px;
+  line-height: 18px;
+  color: #6e5d55;
+  pointer-events: none;
+  text-indent: -0.3px;
+}
+
+#rec3630623001 .tn-elem[data-elem-id="1734649049451"] .tn-atom {
+  background-image: linear-gradient(#6e5d55, #6e5d55), linear-gradient(#6e5d55, #6e5d55) !important;
+  background-repeat: no-repeat !important;
+  background-position: 4.5px 55.5px, 173.5px 55.5px !important;
+  background-size: 150px 1.25px, 154.5px 1.25px !important;
+}
+
+/* Кнопки. Текст ложится слоем поверх элемента вместе с коричневой
+   заливкой — у картинки прямоугольник и подпись были одним целым. */
+#rec3630622401 .tn-elem[data-elem-id="1784573695678000004"] .tn-atom__img,
+#rec3630622401 .tn-elem[data-elem-id="1784573695678000003"] .tn-atom__img,
+#rec3630623001 .tn-elem[data-elem-id="1734649987689"] .tn-atom__img {
+  visibility: hidden !important;
+}
+
+#rec3630622401 .tn-elem[data-elem-id="1784573695678000004"]::after,
+#rec3630622401 .tn-elem[data-elem-id="1784573695678000003"]::after,
+#rec3630623001 .tn-elem[data-elem-id="1734649987689"]::after {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #6e5d55;
+  font-family: "Inter Tight", sans-serif;
+  font-weight: 500;
+  font-size: 13.5px;
+  letter-spacing: 0.3px;
+  line-height: 1;
+  color: #e9eae2;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+#rec3630622401 .tn-elem[data-elem-id="1784573695678000004"]::after { content: "далее"; }
+#rec3630622401 .tn-elem[data-elem-id="1784573695678000003"]::after { content: "отправить"; }
+#rec3630623001 .tn-elem[data-elem-id="1734649987689"]::after { content: "закрыть"; }
+
+/* «Дата и место»: дата, колонки 2 x 180px, высота блока 632px */
+#rec3630621301 .tn-elem[data-elem-id="1764351555090000011"] {
+  height: 104px !important;
+}
+#rec3630621301 .tn-elem[data-elem-id="1764351555090000011"] .tn-atom::before,
+#rec3630621301 .tn-elem[data-elem-id="1764351555090000011"] .tn-atom::after {
+  content: "";
+  position: absolute;
+  top: 87px;
+  width: 58px;
+  height: 1px;
+  pointer-events: none;
+  transition: transform 1.6s cubic-bezier(0.16, 1, 0.3, 1) 0.2s;
+}
+#rec3630621301 .tn-elem[data-elem-id="1764351555090000011"] .tn-atom::before {
+  left: 52px;
+  background: linear-gradient(to left, #93703d, rgba(147, 112, 61, 0));
+  transform-origin: right center;
+}
+#rec3630621301 .tn-elem[data-elem-id="1764351555090000011"] .tn-atom::after {
+  left: 218px;
+  background: linear-gradient(to right, #93703d, rgba(147, 112, 61, 0));
+  transform-origin: left center;
+}
+#rec3630621301.wp-armed:not(.wp-inview) .tn-elem[data-elem-id="1764351555090000011"] .tn-atom::before,
+#rec3630621301.wp-armed:not(.wp-inview) .tn-elem[data-elem-id="1764351555090000011"] .tn-atom::after {
+  transform: scaleX(0);
+}
+
+#rec3630621301 .tn-elem[data-elem-id="1784567840481000002"],
+#rec3630621301 .tn-elem[data-elem-id="1784567853508000003"] {
+  height: 289px !important;
+}
+#rec3630621301 .tn-elem[data-elem-id="1764351555120000016"] { left: -10px !important; }
+#rec3630621301 .tn-elem[data-elem-id="1764351555126000017"] { left: 10px !important; }
+#rec3630621301 .tn-elem[data-elem-id="1788707353951"] { display: none !important; }
+html #rec3630621301 .t396__artboard,
+html #rec3630621301 .t396__carrier,
+html #rec3630621301 .t396__filter {
+  height: calc(632px * var(--zoom, 1)) !important;
+}
+
+#rec3630621301 .wp-places {
+  position: absolute;
+  top: 0;
+  left: -36px;
+  width: 400px;
+  color: #6e5d55;
+  text-align: center;
+  pointer-events: none;
+}
+#rec3630621301 .wp-places__cols {
+  position: relative;
+  display: grid;
+  grid-template-columns: 180px 180px;
+  justify-content: center;
+  align-items: start;
+}
+/* тонкая вертикальная линия между колонками, от времени до конца адресов */
+#rec3630621301 .wp-places__cols::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 25px;
+  height: 173px;
+  width: 1px;
+  background: linear-gradient(to bottom, rgba(147, 112, 61, 0), rgba(147, 112, 61, 0.45) 18%, rgba(147, 112, 61, 0.45) 82%, rgba(147, 112, 61, 0));
+}
+#rec3630621301 .wp-place__label {
+  font: 400 11px/13px "2", sans-serif;
+  letter-spacing: 0.16em;
+  text-indent: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+#rec3630621301 .wp-place__time {
+  margin-top: 12px;
+  font: 100 38px/40px "3", serif;
+  letter-spacing: 0.02em;
+  text-indent: 0.02em;
+  color: #93703d;
+}
+#rec3630621301 .wp-place__rule {
+  width: 28px;
+  height: 1px;
+  margin: 12px auto 0;
+  background: #93703d;
+  opacity: 0.6;
+}
+#rec3630621301 .wp-place__name {
+  margin-top: 14px;
+  font: 500 16px/21px "2", sans-serif;
+  letter-spacing: -0.01em;
+}
+#rec3630621301 .wp-place__addr {
+  margin-top: 8px;
+  font: 400 14px/18.5px "2", sans-serif;
+}
+#rec3630621301 .wp-places__note {
+  position: relative;
+  margin: 32px 0 0;
+  padding-top: 19px;
+  font: 400 14px/20px "2", sans-serif;
+}
+#rec3630621301 .wp-places__note::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 40px;
+  height: 1px;
+  margin-left: -20px;
+  background: #93703d;
+  opacity: 0.6;
+}
+@media (prefers-reduced-motion: reduce) {
+  #rec3630621301 .tn-elem[data-elem-id="1764351555090000011"] .tn-atom::before,
+  #rec3630621301 .tn-elem[data-elem-id="1764351555090000011"] .tn-atom::after { transition: none; }
+}
+
+/* Дресс-код: текст в 5 строк — элемент выше на 18px */
+#rec3630621701 .tn-elem[data-elem-id="1784569536739000045"] {
+  height: 87px !important;
+}
+
+/* Палитра дресс-кода: 12 цветов, 2 ряда по 6 (content/site-texts.mjs, DRESS_PALETTE) */
+#rec3630621701 .dress-palette {
+  position: absolute;
+  top: 577px;               /* zoom масштабирует и top, и ширину */
+  left: 0;
+  width: 400px;
+  zoom: var(--zoom, 1);
+  display: grid;
+  grid-template-columns: repeat(6, 40px);
+  gap: 10px;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  pointer-events: none;
+}
+#rec3630621701 .dress-palette__swatch {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  box-shadow: 0 0 0 1px rgba(110, 93, 85, 0.08), 0 2px 6px rgba(110, 93, 85, 0.12);
+}
+html #rec3630621701 .t396__artboard,
+html #rec3630621701 .t396__carrier,
+html #rec3630621701 .t396__filter {
+  height: calc(747px * var(--zoom, 1)) !important;
+}
+
+/* «Детали»: высота блока 863 -> 768px */
+#rec3630622001 .tn-elem[data-elem-id="1784572903241000002"] { height: 128px !important; }
+#rec3630622001 .tn-elem[data-elem-id="1784572903694000004"] { display: none !important; }
+#rec3630622001 .tn-group[data-group-id="1764347361320000001"] { height: 768px !important; }
+#rec3630622001 .tn-elem[data-elem-id="1788712768882"] { top: 304px !important; }
+html #rec3630622001 .t396__artboard,
+html #rec3630622001 .t396__carrier,
+html #rec3630622001 .t396__filter {
+  height: calc(768px * var(--zoom, 1)) !important;
+}
+
+/* «Рассадка гостей» убрана (REMOVED.seating) */
+#rec3645086601,
+#rec3630622701,
+#rec3630623001 {
+  display: none !important;
+}
+
+/* «Тайминг»: расписание убрано, рисунок с часами и палочкой остаётся */
+#rec3630621501 .t396__artboard > .t396__group {
+  display: none !important;
+}
+#rec3630621501 .tn-elem[data-elem-id="1788709180388"] {
+  top: -40px !important;
+}
+#rec3630621501 .tn-elem[data-elem-id="1788709619092"],
+#rec3630621501 .tn-elem[data-elem-id="1788709619113"],
+#rec3630621501 .tn-elem[data-elem-id="1788709619132"] {
+  top: 228px !important;
+}
+html #rec3630621501 .t396__artboard,
+html #rec3630621501 .t396__carrier,
+html #rec3630621501 .t396__filter {
+  height: calc(536px * var(--zoom, 1)) !important;
+}
+
+/* разделитель между кнопками «На карте»/«Такси» и часами убран */
+#rec3643451701 {
+  display: none !important;
+}
+
+/* Фото пары в рамке вместо календаря (content/site-texts.mjs, FRAME_PHOTO) */
+#rec3630621001 .tn-elem[data-elem-id="1764347361325000004"],
+#rec3630621001 .tn-elem[data-elem-id="1787692688537000002"] {
+  visibility: hidden !important;
+}
+#rec3630621001 .tn-elem[data-elem-id="1788686501584"]::before {
+  content: "";
+  position: absolute;
+  left: 11.5%;
+  top: 6.22%;
+  width: 76.88%;
+  height: 87.55%;
+  z-index: -1;
+  background-image: linear-gradient(to bottom, rgba(58, 44, 36, 0) 50%, rgba(58, 44, 36, 0.62) 100%), url("../img/couple-photo.webp");
+  background-size: 100% 100%, cover;
+  background-position: 0 0, 50% 100%;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+/* Обратный отсчёт до свадьбы (content/site-texts.mjs, COUNTDOWN) */
+#rec3630621001 .tn-elem[data-elem-id="1788686501584"] .wedding-countdown {
+  position: absolute;
+  left: 11.5%;
+  width: 76.88%;
+  bottom: 10%;
+  z-index: 1;
+  text-align: center;
+  color: #fbf7f1;
+  text-shadow: 0 1px 6px rgba(40, 28, 20, 0.35);
+  pointer-events: none;
+}
+#rec3630621001 .tn-elem[data-elem-id="1788686501584"] .wc-title {
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 9px;
+  line-height: 1;
+  letter-spacing: 0.28em;
+  text-indent: 0.28em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  opacity: 0.92;
+}
+#rec3630621001 .tn-elem[data-elem-id="1788686501584"] .wc-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+#rec3630621001 .tn-elem[data-elem-id="1788686501584"] .wc-unit {
+  position: relative;
+  width: 60px;
+}
+#rec3630621001 .tn-elem[data-elem-id="1788686501584"] .wc-unit + .wc-unit::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 5px;
+  height: 26px;
+  width: 1px;
+  background: rgba(251, 247, 241, 0.45);
+}
+#rec3630621001 .tn-elem[data-elem-id="1788686501584"] .wc-num {
+  display: block;
+  font-family: "3", serif;
+  font-weight: 100;
+  font-size: 30px;
+  line-height: 1;
+}
+#rec3630621001 .tn-elem[data-elem-id="1788686501584"] .wc-lab {
+  display: block;
+  margin-top: 6px;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 7.5px;
+  line-height: 1;
+  letter-spacing: 0.2em;
+  text-indent: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+#rec3630621001 .tn-elem[data-elem-id="1788686501584"] .wc-after {
+  font-family: "Marck Script", cursive;
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+/* Сердечко вокруг дня свадьбы (6) */
+#rec3630621001 .tn-elem[data-elem-id="1787692688537000002"] {
+  left: 132.94px !important;
+  top: 131.06px !important;
+  width: 40px !important;
+}
+
+/* Календарь — живая разметка вместо картинки */
+#rec3630621001 .tn-elem[data-elem-id="1764347361325000004"] .tn-atom__img {
+  visibility: hidden !important;
+}
+
+#rec3630621001 .tn-elem[data-elem-id="1764347361325000004"] .live-cal {
+  position: absolute;
+  inset: 0;
+  color: #6e5d55;
+  pointer-events: none;
+}
+
+#rec3630621001 .tn-elem[data-elem-id="1764347361325000004"] .live-cal::before,
+#rec3630621001 .tn-elem[data-elem-id="1764347361325000004"] .live-cal::after {
+  content: "";
+  position: absolute;
+  left: 20px;
+  width: 206px;
+  height: 0.75px;
+  background: #6e5d55;
+}
+#rec3630621001 .tn-elem[data-elem-id="1764347361325000004"] .live-cal::before { top: 55px; }
+#rec3630621001 .tn-elem[data-elem-id="1764347361325000004"] .live-cal::after { top: 285px; }
+
+#rec3630621001 .tn-elem[data-elem-id="1764347361325000004"] .live-cal__month {
+  position: absolute;
+  top: -1.78px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: "Marck Script", cursive;
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 38px;
+}
+
+#rec3630621001 .tn-elem[data-elem-id="1764347361325000004"] .live-cal__grid {
+  position: absolute;
+  top: 69.64px;
+  left: 17.97px;
+  display: grid;
+  grid-template-columns: repeat(7, 30.06px);
+  grid-auto-rows: 31px;
+  font-family: "2", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 31px;
+  text-align: center;
+}
+#rec3630621001 .tn-elem[data-elem-id="1764347361325000004"] .live-cal__grid > span { letter-spacing: 1px; text-indent: 1px; }
+#rec3630621001 .tn-elem[data-elem-id="1764347361325000004"] .live-cal__grid > .live-cal__wd { letter-spacing: 0.5px; text-indent: 0.5px; }
+
+#rec3630621001 .tn-elem[data-elem-id="1764347361325000004"] .live-cal__year {
+  position: absolute;
+  top: 307.84px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: "3", serif;
+  font-weight: 100;
+  font-size: 27.03px;
+  line-height: 27.03px;
+  letter-spacing: 6.65px;
+  text-indent: 11.45px;
+}

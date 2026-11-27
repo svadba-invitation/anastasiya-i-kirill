@@ -1,0 +1,93 @@
+/*! Proinvite plan_popup v1.0.7 · 13.08.2026 · MIT */
+
+.plan_popup-block {
+  display: none !important;
+  position: fixed !important;
+  top: var(--plan-popup-top, 0px) !important;
+  left: var(--plan-popup-left, 0px) !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: var(--plan-popup-vw, 100vw) !important;
+  height: var(--plan-popup-vh, 100vh) !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: var(--plan-popup-vw, 100vw) !important;
+  max-height: var(--plan-popup-vh, 100vh) !important;
+  margin: 0 !important;
+  padding: 0 0 env(safe-area-inset-bottom, 0px) !important;
+  box-sizing: border-box !important;
+  z-index: 2147483401 !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y pinch-zoom;
+  animation-duration: var(--plan-popup-duration, 300ms) !important;
+}
+
+.plan_popup-block.plan_popup-mobile {
+  background: var(--plan-popup-surface, #fff) !important;
+}
+
+.plan_popup-block.plan_popup-closing {
+  top: 0 !important;
+  height: calc(var(--plan-popup-vh, 100vh) + var(--plan-popup-top, 0px)) !important;
+  max-height: none !important;
+  background: var(--plan-popup-page, #fff) !important;
+  animation: none !important;
+}
+
+.plan_popup-block.plan_popup-closing > .t396 {
+  opacity: 0 !important;
+}
+
+.plan_popup-block.plan_popup-show {
+  display: block !important;
+  animation-name: plan-popup-fade-in;
+  animation-timing-function: ease;
+  animation-fill-mode: both;
+}
+
+.plan_popup-block .plan_btn_close,
+.plan_btn_open {
+  cursor: pointer;
+}
+
+.plan_popup-bg {
+  display: none;
+  position: fixed;
+  top: var(--plan-popup-top, 0px);
+  left: var(--plan-popup-left, 0px);
+  width: var(--plan-popup-vw, 100vw);
+  height: var(--plan-popup-vh, 100vh);
+  margin: 0;
+  background: var(--plan-popup-overlay, rgba(0, 0, 0, 0.5));
+  z-index: 2147483400;
+  overscroll-behavior: contain;
+  touch-action: none;
+  animation-duration: var(--plan-popup-duration, 300ms);
+}
+
+.plan_popup-bg.plan_popup-show {
+  display: block;
+  animation-name: plan-popup-fade-in;
+  animation-timing-function: ease;
+  animation-fill-mode: both;
+}
+
+.plan_popup-bg.plan_popup-closing {
+  opacity: 0 !important;
+  animation: none !important;
+}
+
+@keyframes plan-popup-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plan_popup-block,
+  .plan_popup-bg {
+    animation-duration: 0ms !important;
+  }
+}

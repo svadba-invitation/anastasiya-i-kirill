@@ -1,0 +1,2 @@
+/*! Proinvite light_only v1.0.0 · 22.07.2026 · MIT */
+!function(n){"use strict";var i={version:"1.0.0",license:"MIT",init:function(){return i}};n.light_only=n.light_only||{},n.mods=n.mods||{},n.mods.light_only=n.mods.light_only||{},Object.assign(n.light_only,i),Object.assign(n.mods.light_only,i)}(window);

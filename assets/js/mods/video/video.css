@@ -1,0 +1,36 @@
+/*! Proinvite video v1.0.2 · 04.09.2026 · MIT */
+.proinvite-video-target {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.proinvite-video-target.proinvite-video-started {
+  background-image: none !important;
+}
+
+.proinvite-video-target video {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: var(--proinvite-video-fit, cover) !important;
+  display: block !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+}
+
+.proinvite-video-target video.proinvite-video-ready {
+  opacity: 1 !important;
+}
+
+.proinvite-video-target .proinvite-video-preview {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: var(--proinvite-video-fit, cover) !important;
+  display: block !important;
+  z-index: 2 !important;
+  pointer-events: none !important;
+}

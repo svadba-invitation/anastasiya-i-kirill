@@ -1,0 +1,84 @@
+/* Общий стиль для карточек */
+.uc-catalog .t-store__card {
+    flex: 0 0 calc(20% - 16px) !important; /* 5 карточек в ряд на ПК */
+    max-width: calc(20% - 16px) !important;
+    padding: 0 !important; /* Убираем внутренние отступы */
+    box-sizing: border-box; /* Корректный расчет размеров */
+}
+
+/* Сетка каталога */
+.uc-catalog .t-store__grid {
+    display: flex !important; /* Flexbox для адаптации */
+    flex-wrap: wrap !important; /* Перенос строк */
+    justify-content: space-between !important; /* Равномерное распределение */
+    margin: 0 auto; /* Центрирование */
+    gap: 16px; /* Управляем зазорами */
+}
+
+/* Планшеты: 3 карточки в ряд */
+@media (max-width: 1024px) {
+    .uc-catalog .t-store__card {
+        flex: 0 0 calc(33.333% - 16px) !important; /* 3 карточки в ряд */
+        max-width: calc(33.333% - 16px) !important;
+    }
+    .uc-catalog .t-store__grid {
+        gap: 12px; /* Уменьшенные зазоры */
+    }
+}
+
+/* Мобильные устройства: 2 карточки в ряд */
+@media (max-width: 768px) {
+    .uc-catalog .t-store__card {
+        flex: 0 0 calc(50% - 16px) !important; /* 2 карточки в ряд */
+        max-width: calc(50% - 0px) !important;
+        margin-left: 0px !important; /* Убираем отступ слева */
+        margin-right: 0px !important; /* Убираем отступ справа */
+    }
+    .uc-catalog .t-store__grid {
+        justify-content: flex-start !important; /* Выравнивание по левому краю */
+    }
+
+    /* Стили для кнопок на мобильных */
+    .t-store__card__btn {
+        width: 96% !important; /* Ширина кнопки на мобильных устройствах */
+    }
+
+    .t-store__card__textwrapper {
+        padding-top: 5px !important; /* Отступ сверху для текста */
+    }
+
+    .t-store__card__descr {
+        margin-top: 0px !important; /* Убираем отступ сверху для описания */
+    }
+
+    .t-store__card__price-wrapper {
+        margin-top: 2px !important; /* Отступ сверху для цены */
+    }
+
+    .t776 .t-store__card__btns-wrapper {
+        margin-top: 10px !important; /* Отступ сверху для блока с кнопками */
+    }
+
+    .t-btn_sm {
+        height: 40px !important; /* Устанавливаем высоту маленьких кнопок */
+    }
+
+    /* Отступ снизу для колонок на мобильных устройствах */
+    .t-store__grid-cont .t-col,
+    .t-store__grid-cont .t-store__stretch-col {
+        margin-bottom: 20px !important; /* Отступ снизу */
+    }
+    
+    .buttom_c1,
+    .buttom_c1 .tn-atom,
+    .buttom_c1 a,
+    .buttom_c1 button {
+      -webkit-tap-highlight-color: transparent !important;
+    }
+    
+    .buttom_c1 :focus:not(:focus-visible),
+    .buttom_c1:focus:not(:focus-visible) {
+      outline: none !important;
+      box-shadow: none !important;
+}
+

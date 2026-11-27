@@ -1,0 +1,172 @@
+/*! screen_scroll v1.0.0 | PROINVITE | 26.07.2026 | legacy build 36 */
+
+html.screen-scroll-enabled,
+body.screen-scroll-enabled{
+  scroll-behavior: auto !important;
+  overscroll-behavior: none !important;
+  -webkit-overflow-scrolling: auto !important;
+  background: var(--ss-page-bg, transparent) !important;
+}
+
+html.screen-scroll-deck-ready,
+body.screen-scroll-deck-ready{
+  overflow: hidden !important;
+  height: var(--ss-vh, 100vh) !important;
+  min-height: var(--ss-vh, 100vh) !important;
+}
+
+html.screen-scroll-deck-ready #allrecords{
+  min-height: var(--ss-vh, 100vh) !important;
+  background: var(--ss-page-bg, transparent) !important;
+}
+
+.screen-scroll-backdrop{
+  position: fixed !important;
+  z-index: 7990 !important;
+  left: 0 !important;
+  right: 0 !important;
+  top: calc(-1 * var(--ss-over-top, 220px)) !important;
+  width: 100vw !important;
+  height: calc(var(--ss-vh, 100vh) + var(--ss-over-top, 220px) + var(--ss-over-bottom, 320px)) !important;
+  min-height: calc(var(--ss-vh, 100vh) + var(--ss-over-top, 220px) + var(--ss-over-bottom, 320px)) !important;
+  background-color: var(--ss-bg-color, var(--ss-page-bg, transparent)) !important;
+  background-image: var(--ss-bg-image, none) !important;
+  background-size: var(--ss-bg-size, cover) !important;
+  background-position: var(--ss-bg-position, center center) !important;
+  background-repeat: var(--ss-bg-repeat, no-repeat) !important;
+  pointer-events: none !important;
+  opacity: 1 !important;
+  transition:
+    background-color 260ms ease,
+    background-image 260ms ease,
+    background-position 260ms ease !important;
+  transform: translate3d(0,0,0) !important;
+  will-change: background-color, background-image, background-position;
+}
+
+.screen-scroll-card{
+  position: fixed !important;
+  z-index: 8000 !important;
+  left: 0 !important;
+  right: 0 !important;
+  top: 0 !important;
+  width: 100vw !important;
+  height: var(--ss-vh, 100vh) !important;
+  min-height: var(--ss-vh, 100vh) !important;
+  margin: 0 !important;
+  overflow: visible !important;
+  touch-action: none !important;
+  -webkit-user-select: none;
+  user-select: none;
+  transform: translate3d(0, var(--ss-off-down, 730px), 0);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  contain: layout style;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.screen-scroll-card::before,
+.screen-scroll-card::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--ss-card-bg-color, var(--ss-page-bg, transparent));
+  background-image: var(--ss-card-bg-image, none);
+  background-size: var(--ss-card-bg-size, cover);
+  background-position: var(--ss-card-bg-position, center center);
+  background-repeat: var(--ss-card-bg-repeat, no-repeat);
+}
+
+.screen-scroll-card::before{
+  top: calc(-1 * var(--ss-over-top, 220px));
+  height: calc(var(--ss-vh, 100vh) + var(--ss-over-top, 220px));
+}
+
+.screen-scroll-card::after{
+  top: var(--ss-vh, 100vh);
+  height: var(--ss-over-bottom, 320px);
+}
+
+.screen-scroll-card-active,
+.screen-scroll-card-current,
+.screen-scroll-card-target{
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+.screen-scroll-card-active{
+  z-index: 8010 !important;
+  transform: translate3d(0,0,0) !important;
+}
+
+.screen-scroll-card-current{
+  z-index: 8020 !important;
+}
+
+.screen-scroll-card-target{
+  z-index: 8015 !important;
+}
+
+
+/* Во время сброса текущей карты её искусственные хвосты не едут вместе с ней.
+   Фон целевой карты/подложки уже лежит под ней, поэтому шов не должен тянуть хвост предыдущего блока. */
+.screen-scroll-card-current::before,
+.screen-scroll-card-current::after{
+  opacity: 0 !important;
+}
+
+.screen-scroll-card-animating{
+  transition:
+    transform var(--ss-duration, 680ms) cubic-bezier(.22, 1, .36, 1),
+    opacity var(--ss-duration, 680ms) cubic-bezier(.22, 1, .36, 1) !important;
+  will-change: transform, opacity;
+}
+
+.screen-scroll-card-dragging{
+  transition: none !important;
+  will-change: transform, opacity;
+}
+
+.screen-scroll-card .t396,
+.screen-scroll-card .t396__artboard,
+.screen-scroll-card .t396__carrier,
+.screen-scroll-card .t396__filter{
+  overflow: visible !important;
+}
+
+.screen-scroll-card .t396,
+.screen-scroll-card .t396__artboard,
+.screen-scroll-card .t396__carrier,
+.screen-scroll-card .t396__filter{
+  height: var(--ss-vh, 100vh) !important;
+  min-height: var(--ss-vh, 100vh) !important;
+}
+
+.screen-scroll-card .t396__artboard{
+  top: 0 !important;
+}
+
+.screen-scroll-card *{
+  touch-action: none;
+}
+
+.screen-scroll-ignore,
+.uc-click_on,
+.uc-slide-to-unlock,
+.uc-slide_to_unlock,
+.slide-to-unlock,
+.slide_to_unlock{
+  touch-action: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce){
+  .screen-scroll-card-animating{
+    transition-duration: 1ms !important;
+  }
+}

@@ -1,0 +1,57 @@
+/*! Proinvite fresh_load v1.0.8 · 24.09.2026 · MIT */
+
+.uc-block1 {
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.music-btn,
+.uc-lang-switcher2,
+.rsvp-nav-btn,
+:where(#rec4068002701 .tn-elem__40680027011790277437286000001) {
+  opacity: 0;
+  transition: opacity 0.65s ease-in-out;
+  will-change: opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.uc-lang-switcher1 {
+  opacity: 0;
+  transition: opacity var(--pi-preloader-clickon-fade, 900ms) ease-in-out;
+}
+
+.uc-lang-switcher1.uc-intro-visible {
+  opacity: 1;
+}
+
+.uc-delayed-visible {
+  opacity: 1;
+}
+
+/* Tilda paints Zero Block HTML placeholders dark; service-only containers stay transparent. */
+.pi-service-html {
+  background-color: transparent !important;
+}
+
+/* Music controls must not bleed through a fading Click On / Slide To Unlock screen. */
+html.pi-starter-active .music-btn,
+html.pi-starter-active .uc-lang-switcher2,
+html.pi-starter-active .rsvp-nav-btn,
+html.pi-starter-active :where(#rec4068002701 .tn-elem__40680027011790277437286000001) {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Оставлено для обратной совместимости со старыми страницами. */
+#fresh-load-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 999999;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s ease-out;
+}

@@ -1,0 +1,10 @@
+/*! smooth_scroll v3.0.0 | PROINVITE | 11.09.2026 */
+html {
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+}

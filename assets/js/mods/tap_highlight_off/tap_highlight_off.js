@@ -1,0 +1,2 @@
+/*! Proinvite tap_highlight_off v1.0.0 · 22.09.2026 */
+!function(t,i){"use strict";var o="pi-tap-highlight-off",h={version:"1.0.0",init:function(){return i.documentElement.classList.add(o),h},destroy:function(){return i.documentElement.classList.remove(o),h}};t.tap_highlight_off=t.tap_highlight_off||{},t.mods=t.mods||{},t.mods.tap_highlight_off=t.mods.tap_highlight_off||{},Object.assign(t.tap_highlight_off,h),Object.assign(t.mods.tap_highlight_off,h)}(window,document);

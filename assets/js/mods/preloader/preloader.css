@@ -1,0 +1,88 @@
+/*! Proinvite preloader v1.3.5 · 22.09.2026 · MIT */
+
+.pi-preloader {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  width: 100vw;
+  height: calc(var(--pi-preloader-vh, 100vh) + var(--pi-preloader-overscan, 35vh));
+  min-height: calc(var(--pi-preloader-vh, 100vh) + var(--pi-preloader-overscan, 35vh));
+  z-index: 2000200;
+  background: var(--pi-preloader-bg, transparent);
+  opacity: 1;
+  transition: opacity var(--pi-preloader-fade, 900ms) ease-in-out;
+  will-change: opacity;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+}
+
+.pi-preloader__spinner {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: var(--pi-preloader-spinner-size, 34px);
+  height: var(--pi-preloader-spinner-size, 34px);
+  margin-left: calc(var(--pi-preloader-spinner-size, 34px) / -2);
+  margin-top: calc(var(--pi-preloader-spinner-size, 34px) / -2);
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.32);
+  border-top-color: rgba(255, 255, 255, 0.92);
+  animation: pi-preloader-spin 0.82s linear infinite;
+  opacity: 0;
+  transition: opacity var(--pi-preloader-spinner-fade, 700ms) ease-in-out;
+}
+
+
+html.pi-preloader-white-bg .pi-preloader__spinner,
+.pi-preloader.pi-preloader-white-bg .pi-preloader__spinner {
+  border-color: rgba(170, 170, 170, 0.35);
+  border-top-color: rgba(120, 120, 120, 0.95);
+}
+
+.pi-preloader.pi-preloader-spinner-visible:not(.pi-preloader-ready):not(.pi-preloader-hiding) .pi-preloader__spinner {
+  opacity: 1;
+}
+
+.pi-preloader.pi-preloader-ready .pi-preloader__spinner {
+  opacity: 0;
+}
+
+.pi-preloader.pi-preloader-hiding {
+  opacity: 0;
+  pointer-events: none;
+}
+
+html.pi-preloader-on,
+html.pi-preloader-on body {
+  background-color: var(--pi-preloader-bg, transparent) !important;
+  transition-property: none !important;
+  transition-duration: 0ms !important;
+  transition-delay: 0ms !important;
+}
+
+html.pi-preloader-on:not(.pi-preloader-clickon-ready) .uc-lang-switcher1 {
+  opacity: 0 !important;
+  transition: none !important;
+}
+
+html.pi-preloader-on.pi-preloader-clickon-ready .uc-lang-switcher1 {
+  opacity: 1 !important;
+}
+
+html.pi-preloader-on .uc-lang-switcher1 {
+  transition: opacity var(--pi-preloader-clickon-fade, 1000ms) ease-in-out !important;
+}
+
+@keyframes pi-preloader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+[data-pi-preloader-tilda-ready] {
+  opacity: 1 !important;
+  transition: none !important;
+}

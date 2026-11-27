@@ -1,0 +1,103 @@
+/*! Proinvite click_on v1.0.22 · 22.09.2026 · MIT */
+
+/* Fullscreen overlay */
+.uc-click_on{
+  position: absolute !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: auto !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: calc(var(--uc-click_on-vh, 100vh) + var(--uc-click_on-overscan, 45vh)) !important;
+  min-height: calc(var(--uc-click_on-vh, 100vh) + var(--uc-click_on-overscan, 45vh)) !important;
+  z-index: var(--uc-click_on-z, 2000000) !important;
+  background: var(--uc-click_on-bg, var(--uc-click_on-page-bg, var(--pi-preloader-bg, #69762e)));
+  opacity: 1;
+  transition: opacity var(--uc-click_on-fade, 1s) ease;
+  pointer-events: auto !important;
+  touch-action: none;
+  overflow: visible !important;
+  isolation: isolate;
+}
+
+.uc-click_on-backdrop{
+  position: absolute !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: auto !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: calc(var(--uc-click_on-vh, 100vh) + var(--uc-click_on-overscan, 35vh)) !important;
+  min-height: calc(var(--uc-click_on-vh, 100vh) + var(--uc-click_on-overscan, 35vh)) !important;
+  z-index: var(--uc-click_on-backdrop-z, 1999998) !important;
+  background: var(--uc-click_on-bg, var(--uc-click_on-page-bg, var(--pi-preloader-bg, #69762e)));
+  pointer-events: none !important;
+  opacity: 1;
+  transition: opacity var(--uc-click_on-fade, 1s) ease;
+}
+
+.uc-click_on::before,
+.uc-click_on::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: var(--uc-click_on-bg, var(--uc-click_on-page-bg, var(--pi-preloader-bg, #69762e)));
+}
+
+.uc-click_on::before{
+  top: 0;
+  bottom: 0;
+}
+
+.uc-click_on::after{
+  top: var(--uc-click_on-vh, 100vh);
+  height: var(--uc-click_on-overscan, 45vh);
+}
+
+.uc-click_on > *{
+  position: relative;
+  z-index: 1;
+}
+
+/* The first trusted click is allowed to finish, then the whole Tilda shape
+   (including its .tn-atom child) stops participating in hit testing. */
+.uc-click_on [data-uc-click-on-used="1"],
+.uc-click_on [data-uc-click-on-used="1"] *{
+  pointer-events: none !important;
+}
+
+.uc-click_on .t396,
+.uc-click_on .t396__artboard,
+.uc-click_on .t396__carrier,
+.uc-click_on .t396__filter{
+  overflow: visible !important;
+}
+
+@supports (height: 100dvh){
+  .uc-click_on{
+    height: calc(var(--uc-click_on-vh, 100dvh) + var(--uc-click_on-overscan, 45dvh)) !important;
+    min-height: calc(var(--uc-click_on-vh, 100dvh) + var(--uc-click_on-overscan, 45dvh)) !important;
+  }
+
+  .uc-click_on::after{
+    top: var(--uc-click_on-vh, 100dvh);
+    height: var(--uc-click_on-overscan, 45dvh);
+  }
+
+  .uc-click_on-backdrop{
+    height: calc(var(--uc-click_on-vh, 100dvh) + var(--uc-click_on-overscan, 35dvh)) !important;
+    min-height: calc(var(--uc-click_on-vh, 100dvh) + var(--uc-click_on-overscan, 35dvh)) !important;
+  }
+
+}
+
+body.no-scroll{
+  overflow: hidden;
+}
+
+.t-rec.uc-defer{
+  /* intentionally empty */
+}

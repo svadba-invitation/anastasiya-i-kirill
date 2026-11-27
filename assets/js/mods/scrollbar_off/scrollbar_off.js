@@ -1,0 +1,2 @@
+/*! scrollbar_off v1.0.0 | PROINVITE | 26.07.2026 */
+!function(o){"use strict";function r(o){}o.scrollbar_off=o.scrollbar_off||{},o.mods=o.mods||{},o.mods.scrollbar_off=o.mods.scrollbar_off||{},o.scrollbar_off.init=r,o.mods.scrollbar_off.init=r,o.scrollbar_off.version="1.0.0",o.mods.scrollbar_off.version="1.0.0"}(window);

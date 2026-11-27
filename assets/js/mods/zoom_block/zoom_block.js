@@ -1,0 +1,2 @@
+/*! zoom_block v1.0.0 | PROINVITE | 26.07.2026 */
+!function(o){"use strict";function e(o){o.preventDefault()}function n(o){}o.zoom_block=o.zoom_block||{},o.mods=o.mods||{},o.mods.zoom_block=o.mods.zoom_block||{},document.addEventListener("gesturestart",e,{passive:!1}),document.addEventListener("gesturechange",e,{passive:!1}),document.addEventListener("gestureend",e,{passive:!1}),o.zoom_block.init=n,o.mods.zoom_block.init=n,o.zoom_block.version="1.0.0",o.mods.zoom_block.version="1.0.0"}(window);

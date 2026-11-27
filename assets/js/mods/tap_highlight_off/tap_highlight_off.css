@@ -1,0 +1,19 @@
+/*! Proinvite tap_highlight_off v1.0.0 · 22.09.2026 */
+
+html.pi-tap-highlight-off,
+html.pi-tap-highlight-off body,
+html.pi-tap-highlight-off body * {
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0) !important;
+}
+
+@media (hover: none), (pointer: coarse) {
+  html.pi-tap-highlight-off body *:focus {
+    outline: none !important;
+  }
+}
+
+@supports selector(:focus-visible) {
+  html.pi-tap-highlight-off body *:focus:not(:focus-visible) {
+    outline: none !important;
+  }
+}

@@ -1,0 +1,32 @@
+/* cloud_vote v1.2.2 / 16.07.2026 */
+#allrecords.cloud-vote-overflow-visible {
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+}
+
+.cloud-vote-block,
+.cloud-vote-block .t396,
+.cloud-vote-block .t396__artboard,
+.cloud-vote-block .t396__carrier,
+.cloud-vote-block .t396__filter {
+  overflow: visible !important;
+}
+
+.cloud-vote-block [class*="cloud-vote-btn_"] {
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cloud-vote-block .cloud-vote-selected {
+  opacity: 1 !important;
+}
+
+.cloud-vote-block .cloud-vote-inactive {
+  opacity: 0.5 !important;
+}
+
+.cloud-vote-block .cloud-vote-loading,
+.cloud-vote-block .cloud-vote-disabled {
+  cursor: default;
+}

@@ -1,0 +1,36 @@
+/*! Proinvite light_only v1.0.0 · 22.07.2026 · MIT */
+
+/* Просим браузер использовать светлую схему, не задавая цвета макета. */
+:root {
+  color-scheme: light !important;
+  forced-color-adjust: none !important;
+}
+
+/* Убираем автоматическую инверсию и фильтры браузера. */
+html,
+body {
+  -webkit-filter: none !important;
+  filter: none !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  html,
+  body,
+  body * {
+    -webkit-filter: none !important;
+    filter: none !important;
+    forced-color-adjust: none !important;
+  }
+}
+
+@media (inverted-colors: inverted) {
+  html,
+  body,
+  body * {
+    -webkit-filter: none !important;
+    filter: none !important;
+    forced-color-adjust: none !important;
+  }
+}

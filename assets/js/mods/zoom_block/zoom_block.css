@@ -1,0 +1,8 @@
+/*! zoom_block v1.0.0 | PROINVITE | 26.07.2026 */
+
+/* Запрет жестового зума (pinch-zoom) для Android и других платформ */
+html,
+body {
+  touch-action: pan-x pan-y;
+}
+
