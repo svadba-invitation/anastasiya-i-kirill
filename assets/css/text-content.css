@@ -805,9 +805,7 @@ html #rec3630622001 .t396__filter {
   height: calc(768px * var(--zoom, 1)) !important;
 }
 
-/* «Рассадка гостей» убрана (REMOVED.seating) */
-#rec3645086601,
-#rec3630622701,
+/* окно «План рассадки» скрыто (REMOVED.seatingPlan) */
 #rec3630623001 {
   display: none !important;
 }
